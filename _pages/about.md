@@ -41,6 +41,7 @@ _AAAI (CCF-A)_
 
 
 # 🎖 Honors and Awards
+- *2026.09* First-Class Doctoral Scholarship Shandong University.
 - *2024.09* First Class of Academic Scholarship, Shandong University.
 - *2024.01* Outstanding Graduates, Shandong Province.
 - *2024.01* Outstanding Graduates, Shandong University. 
