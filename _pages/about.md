@@ -24,9 +24,21 @@ My research interests are primarily focused on Pronunciation Assessment, Multimo
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper is accepted by AAAI 2027 (CCF-A)! 
 - *2025.11*: &nbsp;🎉🎉 One paper is accepted by AAAI 2026 (CCF-A)! 
 
 # 📝 Publications 
+<!-- Paper2 -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/IGA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation]()
+
+**Hong Han**, Bo-Lin Zhang, Xin Luo,  Bingheng Yan, Guanqun Xu, Jianxun Jiang, Xin-Shun Xu
+
+_AAAI (CCF-A)_
+</div>
+</div>
 <!-- Paper1 -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/HIA.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
